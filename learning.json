@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-28T23:56:43.293552+00:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T23:56:40.170703+00:00",
   "learning": [
-    {"kind": "tutorial", "title": "Google AI Pro 日区 720JP / 月 学生优惠教程相关帖简易汇总", "source": "linuxdo", "url": "https://linux.do/t/topic/3264468"},
-    {"kind": "tutorial", "title": "谷歌antigravity反送中教程", "source": "linuxdo", "url": "https://linux.do/t/topic/3264462"},
+    {"kind": "tutorial", "title": "白嫖使用Croli里面的claude；codex；gemin教程", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1091783-1"},
     {"kind": "video", "title": "半夜福利，hub站GPT免费蹬", "source": "linuxdo", "url": "https://linux.do/t/topic/3213376"},
     {"kind": "paper", "title": "开源一个 Agent 长期记忆系统：262k 多跳 48.3%，高于 CAR 论文报告的 41%", "source": "v2ex", "url": "https://www.v2ex.com/t/1258680"},
-    {"kind": "video", "title": "hub站免费6.1sol", "source": "linuxdo", "url": "https://linux.do/t/topic/3218744"}
+    {"kind": "video", "title": "hub站免费6.1sol", "source": "linuxdo", "url": "https://linux.do/t/topic/3218744"},
+    {"kind": "paper", "title": "给 DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic 这个无审查模型做一个中文安全测评", "source": "linuxdo", "url": "https://linux.do/t/topic/3181367"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "Kimi for Science：最高 $20,000 Kimi API 额度", "offer": "获选申请者最高可得 $20,000 Kimi API 额度（约70亿 tokens），另含技术支持与早期模型访问，额度仅用于模型调用、非现金", "url": "https://that.promo/free-ai-api-credits", "value": "最高约$20,000 API额度（约70亿 tokens）", "type": "free"},
-    {"title": "Moonshot Kimi API 最高 $20,000 免费额度", "offer": "获选申请人可获最高 $20,000 Kimi API 额度（约70亿 tokens），另含技术支持与早期模型访问", "url": "https://that.promo/free-ai-api-credits", "value": "约$20,000额度（约70亿 tokens）", "type": "free"},
-    {"title": "BBVA 免手续费在线账户 首年最高 €760", "offer": "开立 BBVA 免手续费在线账户，首年使用账户最高可得 €760，账户及 Aqua 借记卡免管理费。", "url": "https://www.bbva.es/en/general/hazte-cliente/abrir-cuenta-bancaria-online.app.content.html", "value": "最高 €760（约 $882）", "type": "free"}
+    {"title": "AWS Activate 初创企业云额度", "offer": "初创企业最高可获 200,000 美元 AWS 云额度", "url": "https://www.spheron.network/blog/free-gpu-cloud-credits-2026/", "value": "约$200,000额度", "type": "free"},
+    {"title": "Bankwest 虚拟卡最高 $40 返现", "offer": "使用代码 VIRTUAL 开设 Easy Transaction Account，并在前两个 30 天内各用虚拟卡消费 $50，可各获 $20 返现，最高 $40", "url": "https://www.bankwest.com.au/bank-accounts/no-fee-account?redirurl=%2Fpersonal%2Feveryday-accounts%2Feveryday-transaction-accounts%2Fstudent-account", "value": "最高 40 澳元（约 $26）", "type": "free"},
+    {"title": "Solid 加密卡 $10 开卡奖励", "offer": "使用优惠码 75LP9 注册 Solid 可获 $10 开卡奖励，免费 Core 虚拟 Visa 卡享 3%-5% USDC 返现", "url": "https://www.spendnode.io/crypto-cards/solid/", "value": "$10开卡奖励", "type": "free"}
   ]
 }
