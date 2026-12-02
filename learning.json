@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-01T23:56:00.981414+00:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T23:56:34.475188+00:00",
   "learning": [
+    {"kind": "video", "title": "土区开通 Google AI Pro 送 YouTube Premium Lite，还有 5T 存储", "source": "v2ex", "url": "https://www.v2ex.com/t/1261451"},
+    {"kind": "tutorial", "title": "〖攻略贴〗BERO HOST 2026 圣诞日历全解析：4 档十周年套餐交互算账", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1100851-1"},
     {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"},
     {"kind": "video", "title": "半夜福利，hub站GPT免费蹬", "source": "linuxdo", "url": "https://linux.do/t/topic/3213376"},
-    {"kind": "paper", "title": "开源一个 Agent 长期记忆系统：262k 多跳 48.3%，高于 CAR 论文报告的 41%", "source": "v2ex", "url": "https://www.v2ex.com/t/1258680"},
-    {"kind": "video", "title": "hub站免费6.1sol", "source": "linuxdo", "url": "https://linux.do/t/topic/3218744"},
-    {"kind": "paper", "title": "给 DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic 这个无审查模型做一个中文安全测评", "source": "linuxdo", "url": "https://linux.do/t/topic/3181367"}
+    {"kind": "paper", "title": "开源一个 Agent 长期记忆系统：262k 多跳 48.3%，高于 CAR 论文报告的 41%", "source": "v2ex", "url": "https://www.v2ex.com/t/1258680"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "AWS Activate 免费额度（最高 $200K）", "offer": "AWS Activate 免费云额度翻倍至 $200K，可用于 GPU 云算力", "url": "https://www.spheron.network/blog/free-gpu-cloud-credits-2026/", "value": "约 $200,000 额度", "type": "free"},
-    {"title": "BBVA 在线开户首年最高 €760 奖励", "offer": "开通 BBVA 免费在线账户，首年使用账户最高可赚 €760，且账户及 Aqua 借记卡免管理费。", "url": "https://www.bbva.es/en/general/hazte-cliente/abrir-cuenta-bancaria-online.app.content.html", "value": "最高 €760，约 $880", "type": "free"},
-    {"title": "Azure $200 云额度", "offer": "可获得 $200 限时云额度", "url": "https://serverbudget.com/free-trial-vps", "value": "约$200额度", "type": "trial"}
+    {"title": "Compute Crunch Pack：21个GPU/推理额度合集", "offer": "21个已验证GPU与推理额度优惠合集，明确标注的一次性美元额度最高达$121,242", "url": "https://perq.sh/packs/compute-crunch-pack", "value": "最高$121,242明确标注的一次性美元额度（21个优惠中13个有明确金额）", "type": "free"},
+    {"title": "UpCloud $500 免费试用额度", "offer": "可获得 $500 额度，30 天内使用。", "url": "https://taskpanel.io/blog/free-vps-trials-compared-upcloud-digitalocean-vultr-and-kamatera", "value": "约$500额度 / 30 天", "type": "trial"},
+    {"title": "Bankwest Easy Transaction Account 最高$40虚拟卡现金返还", "offer": "开立Bankwest Easy Transaction Account并用虚拟卡消费，可最高得40澳元现金返还。", "url": "https://www.bankwest.com.au/bank-accounts/no-fee-account?promocode=12340smm&cid=12340smm", "value": "最高40澳元现金返还，约$27", "type": "free"}
   ]
 }
