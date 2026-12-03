@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-02T23:56:34.475188+00:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T23:57:13.066458+00:00",
   "learning": [
-    {"kind": "video", "title": "土区开通 Google AI Pro 送 YouTube Premium Lite，还有 5T 存储", "source": "v2ex", "url": "https://www.v2ex.com/t/1261451"},
-    {"kind": "tutorial", "title": "〖攻略贴〗BERO HOST 2026 圣诞日历全解析：4 档十周年套餐交互算账", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1100851-1"},
+    {"kind": "tutorial", "title": "最近“云 Agent”这个概念好像有点火 简单聊一下我对“云 Agent”和“本地 Agent”的一些看法 对大型代码项目和团队工程来说，云 Agent 确实有用 但对绝大多数个人用户（尤其是开发者和自媒体创作者）来说 很多时候它其实没那么实用", "source": "x", "url": "https://x.com/antiAIvo/status/2128331639138975955"},
+    {"kind": "tutorial", "title": "如何2刀完成google ultra-20x订阅-技术讲解", "source": "linuxdo", "url": "https://linux.do/t/topic/3297389"},
     {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"},
     {"kind": "video", "title": "半夜福利，hub站GPT免费蹬", "source": "linuxdo", "url": "https://linux.do/t/topic/3213376"},
     {"kind": "paper", "title": "开源一个 Agent 长期记忆系统：262k 多跳 48.3%，高于 CAR 论文报告的 41%", "source": "v2ex", "url": "https://www.v2ex.com/t/1258680"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "Compute Crunch Pack：21个GPU/推理额度合集", "offer": "21个已验证GPU与推理额度优惠合集，明确标注的一次性美元额度最高达$121,242", "url": "https://perq.sh/packs/compute-crunch-pack", "value": "最高$121,242明确标注的一次性美元额度（21个优惠中13个有明确金额）", "type": "free"},
-    {"title": "UpCloud $500 免费试用额度", "offer": "可获得 $500 额度，30 天内使用。", "url": "https://taskpanel.io/blog/free-vps-trials-compared-upcloud-digitalocean-vultr-and-kamatera", "value": "约$500额度 / 30 天", "type": "trial"},
-    {"title": "Bankwest Easy Transaction Account 最高$40虚拟卡现金返还", "offer": "开立Bankwest Easy Transaction Account并用虚拟卡消费，可最高得40澳元现金返还。", "url": "https://www.bankwest.com.au/bank-accounts/no-fee-account?promocode=12340smm&cid=12340smm", "value": "最高40澳元现金返还，约$27", "type": "free"}
+    {"title": "Perq Compute Crunch Pack：GPU/推理额度合集", "offer": "21 个已验证的 GPU 与推理额度优惠合集，明确额度合计最高 $121,242", "url": "https://perq.sh/packs/compute-crunch-pack", "value": "21 个优惠明确额度合计最高 $121,242", "type": "free"},
+    {"title": "UpCloud $500 免费试用额度（30 天）", "offer": "UpCloud 提供 $500 额度，可在 30 天内免费试用 VPS。", "url": "https://taskpanel.io/blog/free-vps-trials-compared-upcloud-digitalocean-vultr-and-kamatera", "value": "约$500额度", "type": "trial"},
+    {"title": "Azure $200 免费试用额度", "offer": "Azure 提供 $200 额度（30 天有效），另有 12 个月小型虚拟机免费额度。", "url": "https://askgpu.com/free-vps-tiers-oracle-aws-google-azure/", "value": "约$200额度", "type": "trial"}
   ]
 }
