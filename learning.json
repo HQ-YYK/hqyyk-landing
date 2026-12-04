@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-03T23:57:13.066458+00:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-04T23:56:51.247546+00:00",
   "learning": [
-    {"kind": "tutorial", "title": "最近“云 Agent”这个概念好像有点火 简单聊一下我对“云 Agent”和“本地 Agent”的一些看法 对大型代码项目和团队工程来说，云 Agent 确实有用 但对绝大多数个人用户（尤其是开发者和自媒体创作者）来说 很多时候它其实没那么实用", "source": "x", "url": "https://x.com/antiAIvo/status/2128331639138975955"},
-    {"kind": "tutorial", "title": "如何2刀完成google ultra-20x订阅-技术讲解", "source": "linuxdo", "url": "https://linux.do/t/topic/3297389"},
+    {"kind": "tutorial", "title": "免费薅6个月Claude Ultra完整教程", "source": "linuxdo", "url": "https://linux.do/t/topic/3303776"},
+    {"kind": "tutorial", "title": "全网最详细的家宽IP评测指南：手把手教你怎么看家宽IP到底是否干净？以后不要看NQ或者双ISP就默认是干净IP了，已经过时了", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1105829-1"},
+    {"kind": "tutorial", "title": "把 Learning Vim 做成了可以边看边练的网页教程", "source": "v2ex", "url": "https://www.v2ex.com/t/1262075"},
     {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"},
-    {"kind": "video", "title": "半夜福利，hub站GPT免费蹬", "source": "linuxdo", "url": "https://linux.do/t/topic/3213376"},
-    {"kind": "paper", "title": "开源一个 Agent 长期记忆系统：262k 多跳 48.3%，高于 CAR 论文报告的 41%", "source": "v2ex", "url": "https://www.v2ex.com/t/1258680"}
+    {"kind": "paper", "title": "paper-deconstruction：学生党狂喜！论文拆解+分析+素材库构建skill！", "source": "linuxdo", "url": "https://linux.do/t/topic/3264075"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "Perq Compute Crunch Pack：GPU/推理额度合集", "offer": "21 个已验证的 GPU 与推理额度优惠合集，明确额度合计最高 $121,242", "url": "https://perq.sh/packs/compute-crunch-pack", "value": "21 个优惠明确额度合计最高 $121,242", "type": "free"},
-    {"title": "UpCloud $500 免费试用额度（30 天）", "offer": "UpCloud 提供 $500 额度，可在 30 天内免费试用 VPS。", "url": "https://taskpanel.io/blog/free-vps-trials-compared-upcloud-digitalocean-vultr-and-kamatera", "value": "约$500额度", "type": "trial"},
-    {"title": "Azure $200 免费试用额度", "offer": "Azure 提供 $200 额度（30 天有效），另有 12 个月小型虚拟机免费额度。", "url": "https://askgpu.com/free-vps-tiers-oracle-aws-google-azure/", "value": "约$200额度", "type": "trial"}
+    {"title": "Compute Crunch Pack 云/GPU免费额度合集", "offer": "21个已验证云/GPU优惠合集，明确一次性美元额度合计最高$121,242，其中12个无需申请", "url": "https://perq.sh/packs/compute-crunch-pack", "value": "合计最高$121,242（21个优惠中13个有明确美元额度）", "type": "free"},
+    {"title": "UpCloud $500 试用额度", "offer": "可获得$500试用额度，有效期30天，用于运行云服务器", "url": "https://taskpanel.io/blog/free-vps-trials-compared-upcloud-digitalocean-vultr-and-kamatera", "value": "约$500额度，30天有效", "type": "trial"},
+    {"title": "ChatGPT 免费版", "offer": "免费版提供与 GPT-6 的无限文本对话", "url": "https://aiformguide.com/free-tools", "value": "未知（未标金额，免费层）", "type": "free"}
   ]
 }
