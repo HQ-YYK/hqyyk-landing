@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-04T23:56:51.247546+00:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-05T23:56:13.187528+00:00",
   "learning": [
-    {"kind": "tutorial", "title": "免费薅6个月Claude Ultra完整教程", "source": "linuxdo", "url": "https://linux.do/t/topic/3303776"},
-    {"kind": "tutorial", "title": "全网最详细的家宽IP评测指南：手把手教你怎么看家宽IP到底是否干净？以后不要看NQ或者双ISP就默认是干净IP了，已经过时了", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1105829-1"},
-    {"kind": "tutorial", "title": "把 Learning Vim 做成了可以边看边练的网页教程", "source": "v2ex", "url": "https://www.v2ex.com/t/1262075"},
-    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"},
-    {"kind": "paper", "title": "paper-deconstruction：学生党狂喜！论文拆解+分析+素材库构建skill！", "source": "linuxdo", "url": "https://linux.do/t/topic/3264075"}
+    {"kind": "tutorial", "title": "【最新同步】最近Saily新增了很多好号，但价格恢复6.99刀/年，教程依旧可用", "source": "linuxdo", "url": "https://linux.do/t/topic/3307040"},
+    {"kind": "tutorial", "title": "【12.5】持续更新ing Qwen4 35B A3B个人本地部署指南（Strata引擎）建议32G+8G", "source": "linuxdo", "url": "https://linux.do/t/topic/3304850"},
+    {"kind": "tutorial", "title": "如何看GPT team是否有额度双倍 步骤", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1108780-1"},
+    {"kind": "tutorial", "title": "电信年底送话费，保姆级教程确定不来看看吗👀", "source": "linuxdo", "url": "https://linux.do/t/topic/3309386"},
+    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "Compute Crunch Pack 云/GPU免费额度合集", "offer": "21个已验证云/GPU优惠合集，明确一次性美元额度合计最高$121,242，其中12个无需申请", "url": "https://perq.sh/packs/compute-crunch-pack", "value": "合计最高$121,242（21个优惠中13个有明确美元额度）", "type": "free"},
-    {"title": "UpCloud $500 试用额度", "offer": "可获得$500试用额度，有效期30天，用于运行云服务器", "url": "https://taskpanel.io/blog/free-vps-trials-compared-upcloud-digitalocean-vultr-and-kamatera", "value": "约$500额度，30天有效", "type": "trial"},
-    {"title": "ChatGPT 免费版", "offer": "免费版提供与 GPT-6 的无限文本对话", "url": "https://aiformguide.com/free-tools", "value": "未知（未标金额，免费层）", "type": "free"}
+    {"title": "OpenAI API 学生/研究者最高 $1,000 额度", "offer": "符合条件的学生与研究者可申请最高 $1,000 OpenAI API 额度，有效期 12 个月", "url": "https://perq.sh/category/llm-api", "value": "最高$1,000 OpenAI API额度，有效期12个月", "type": "free"},
+    {"title": "Kamatera $100 试用额度", "offer": "注册可获 $100 试用额度，30 天内使用", "url": "https://serverbudget.com/free-trial-vps", "value": "$100额度，30天", "type": "trial"},
+    {"title": "MLH Hack Week：免费 1 个月 X Premium", "offer": "参与 MLH Global Hack Week 开源周可免费领取 1 个月 X Premium（含 Grok Bot 和 Cursor）", "url": "https://www.aipromonow.com/en/deals?tag=%E5%85%8D%E8%B4%B9&status=active", "value": "约$30（X Premium 原价 $30/月）", "type": "free"}
   ]
 }
