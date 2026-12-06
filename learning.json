@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-05T23:56:13.187528+00:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-06T23:56:44.246965+00:00",
   "learning": [
-    {"kind": "tutorial", "title": "【最新同步】最近Saily新增了很多好号，但价格恢复6.99刀/年，教程依旧可用", "source": "linuxdo", "url": "https://linux.do/t/topic/3307040"},
-    {"kind": "tutorial", "title": "【12.5】持续更新ing Qwen4 35B A3B个人本地部署指南（Strata引擎）建议32G+8G", "source": "linuxdo", "url": "https://linux.do/t/topic/3304850"},
-    {"kind": "tutorial", "title": "如何看GPT team是否有额度双倍 步骤", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1108780-1"},
-    {"kind": "tutorial", "title": "电信年底送话费，保姆级教程确定不来看看吗👀", "source": "linuxdo", "url": "https://linux.do/t/topic/3309386"},
-    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"}
+    {"kind": "paper", "title": "数学界再次迎来核弹洗地！谷歌在github上发布Gemini4检查数万篇已发表的数学论文的结果", "source": "linuxdo", "url": "https://linux.do/t/topic/3312248"},
+    {"kind": "tutorial", "title": "奇怪之前自己发的白嫖Claude Ultra教程看不到了", "source": "linuxdo", "url": "https://linux.do/t/topic/3313739"},
+    {"kind": "tutorial", "title": "如何榨干网页端Gemini pro额度", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1110141-1"},
+    {"kind": "tutorial", "title": "新的0刀google gemini ultra一个月教程来了", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1110976-1"},
+    {"kind": "tutorial", "title": "干货，100%Claude 防封号教学指南！", "source": "v2ex", "url": "https://www.v2ex.com/t/1262533"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "OpenAI API 学生/研究者最高 $1,000 额度", "offer": "符合条件的学生与研究者可申请最高 $1,000 OpenAI API 额度，有效期 12 个月", "url": "https://perq.sh/category/llm-api", "value": "最高$1,000 OpenAI API额度，有效期12个月", "type": "free"},
-    {"title": "Kamatera $100 试用额度", "offer": "注册可获 $100 试用额度，30 天内使用", "url": "https://serverbudget.com/free-trial-vps", "value": "$100额度，30天", "type": "trial"},
-    {"title": "MLH Hack Week：免费 1 个月 X Premium", "offer": "参与 MLH Global Hack Week 开源周可免费领取 1 个月 X Premium（含 Grok Bot 和 Cursor）", "url": "https://www.aipromonow.com/en/deals?tag=%E5%85%8D%E8%B4%B9&status=active", "value": "约$30（X Premium 原价 $30/月）", "type": "free"}
+    {"title": "Google Cloud $300 免费试用额度", "offer": "提供 $300 限时云积分用于试用云服务", "url": "https://serverbudget.com/free-trial-vps", "value": "约$300额度", "type": "trial"},
+    {"title": "AWS 新客 $200 免费额度（6个月）", "offer": "新客户可获得最高 $200 免费额度，有效期6个月，用于 AWS 云服务/VPS。", "url": "https://askgpu.com/free-vps-tiers-oracle-aws-google-azure/", "value": "约$200额度", "type": "trial"},
+    {"title": "OpenAI Rosalind Academic Plan：实验室免费12个月 ChatGPT Business 席位", "offer": "获批实验室可免费获得最多30个 ChatGPT Business Standard 席位，为期12个月，含 ChatGPT、Codex 及 GPT-Rosalind 模型访问", "url": "https://www.aipromonow.com/en/deals?status=active&page=7", "value": "未知，文本未给出 Business Standard 单价，仅说明最多30席免费12个月", "type": "free"}
   ]
 }
