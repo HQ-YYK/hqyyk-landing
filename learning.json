@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-06T23:56:44.246965+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-07T23:55:35.085879+00:00",
   "learning": [
-    {"kind": "paper", "title": "数学界再次迎来核弹洗地！谷歌在github上发布Gemini4检查数万篇已发表的数学论文的结果", "source": "linuxdo", "url": "https://linux.do/t/topic/3312248"},
-    {"kind": "tutorial", "title": "奇怪之前自己发的白嫖Claude Ultra教程看不到了", "source": "linuxdo", "url": "https://linux.do/t/topic/3313739"},
-    {"kind": "tutorial", "title": "如何榨干网页端Gemini pro额度", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1110141-1"},
-    {"kind": "tutorial", "title": "新的0刀google gemini ultra一个月教程来了", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1110976-1"},
-    {"kind": "tutorial", "title": "干货，100%Claude 防封号教学指南！", "source": "v2ex", "url": "https://www.v2ex.com/t/1262533"}
+    {"kind": "video", "title": "0.1x的GPT6系列,Hub站", "source": "linuxdo", "url": "https://linux.do/t/topic/3318743"},
+    {"kind": "paper", "title": "谷歌 DeepMind 开源 Formal Papers，给论文进行大规模形式化验证", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1111785-1"},
+    {"kind": "tutorial", "title": "如何解决IPQS分数高的问题", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1113639-1"},
+    {"kind": "tutorial", "title": "Claude 防封号教学指南", "source": "v2ex", "url": "https://www.v2ex.com/t/1262859"},
+    {"kind": "tutorial", "title": "修改Google国家区域教程", "source": "nodeseek", "url": "https://www.nodeseek.com/post-994667-1"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "Google Cloud $300 免费试用额度", "offer": "提供 $300 限时云积分用于试用云服务", "url": "https://serverbudget.com/free-trial-vps", "value": "约$300额度", "type": "trial"},
-    {"title": "AWS 新客 $200 免费额度（6个月）", "offer": "新客户可获得最高 $200 免费额度，有效期6个月，用于 AWS 云服务/VPS。", "url": "https://askgpu.com/free-vps-tiers-oracle-aws-google-azure/", "value": "约$200额度", "type": "trial"},
-    {"title": "OpenAI Rosalind Academic Plan：实验室免费12个月 ChatGPT Business 席位", "offer": "获批实验室可免费获得最多30个 ChatGPT Business Standard 席位，为期12个月，含 ChatGPT、Codex 及 GPT-Rosalind 模型访问", "url": "https://www.aipromonow.com/en/deals?status=active&page=7", "value": "未知，文本未给出 Business Standard 单价，仅说明最多30席免费12个月", "type": "free"}
+    {"title": "Bluevine $500 国际迎新优惠", "offer": "新开 Bluevine Business Checking 账户可获 $500 迎新优惠", "url": "https://www.bluevine.com/500-international-welcome-offer-terms-conditions", "value": "$500", "type": "free"},
+    {"title": "ChatGPT Codex $100 额度", "offer": "$100 ChatGPT 额度用于 Codex（2,500 credits）", "url": "https://perq.sh/category/dev-tools", "value": "约$100（2,500 credits）", "type": "free"},
+    {"title": "Figma for Education 免费专业版", "offer": "经验证的学生和教育工作者可免费使用 Figma 专业版及 AI 工具", "url": "https://freeaihub.org/en/", "value": "未知（文本未给出定价）", "type": "free"}
   ]
 }
