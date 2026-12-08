@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-07T23:55:35.085879+00:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-08T23:56:43.699182+00:00",
   "learning": [
-    {"kind": "video", "title": "0.1x的GPT6系列,Hub站", "source": "linuxdo", "url": "https://linux.do/t/topic/3318743"},
-    {"kind": "paper", "title": "谷歌 DeepMind 开源 Formal Papers，给论文进行大规模形式化验证", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1111785-1"},
-    {"kind": "tutorial", "title": "如何解决IPQS分数高的问题", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1113639-1"},
-    {"kind": "tutorial", "title": "Claude 防封号教学指南", "source": "v2ex", "url": "https://www.v2ex.com/t/1262859"},
-    {"kind": "tutorial", "title": "修改Google国家区域教程", "source": "nodeseek", "url": "https://www.nodeseek.com/post-994667-1"}
+    {"kind": "paper", "title": "Anthropic 试验：社科研究者用 Claude Code 后新项目多 14%，论文产出没有明显增加", "source": "linuxdo", "url": "https://linux.do/t/topic/3322035"},
+    {"kind": "paper", "title": "哈佛研究：美国仅 2.9% 消费者为 AI 付费，OpenAI ChatGPT、谷歌 Gemini 等一年留存率暴跌超 5 成", "source": "linuxdo", "url": "https://linux.do/t/topic/3320229"},
+    {"kind": "tutorial", "title": "准备开个免费的中转站如何", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1115560-1"},
+    {"kind": "tutorial", "title": "【详细羊毛教程】14英镑+英国保号卡topcashback+英国 ASDA eSIM 详细开卡教程：£5 开卡，£14 返现，低成本长期保号", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1107527-1"},
+    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "Bluevine $500 国际迎新优惠", "offer": "新开 Bluevine Business Checking 账户可获 $500 迎新优惠", "url": "https://www.bluevine.com/500-international-welcome-offer-terms-conditions", "value": "$500", "type": "free"},
-    {"title": "ChatGPT Codex $100 额度", "offer": "$100 ChatGPT 额度用于 Codex（2,500 credits）", "url": "https://perq.sh/category/dev-tools", "value": "约$100（2,500 credits）", "type": "free"},
-    {"title": "Figma for Education 免费专业版", "offer": "经验证的学生和教育工作者可免费使用 Figma 专业版及 AI 工具", "url": "https://freeaihub.org/en/", "value": "未知（文本未给出定价）", "type": "free"}
+    {"title": "AWS Activate 积分最高 $200,000", "offer": "符合条件的初创企业最高可获得 $200,000 AWS Activate 积分，AI 初创企业可获额外积分。", "url": "https://perq.sh/blog/cloud-gpu-ai-credits-guide", "value": "最高 $200,000 AWS Activate 积分", "type": "free"},
+    {"title": "Nebius 云算力额度（最高 $50,000）", "offer": "Nebius 提供最高 50,000 美元的一次性云算力额度。", "url": "https://perq.sh/compare/gpu-inference-cloud-credits", "value": "$50,000 一次性额度，该对比表中最大的一次性美元额度", "type": "free"},
+    {"title": "Nebius 一次性 $50,000 云算力额度", "offer": "提供 $50,000 的一次性 GPU/推理云算力额度，为对比表中最大的一次性额度。", "url": "https://perq.sh/compare/gpu-inference-cloud-credits", "value": "$50,000 一次性额度", "type": "free"}
   ]
 }
