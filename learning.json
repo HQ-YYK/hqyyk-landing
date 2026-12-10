@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-09T23:56:51.379775+00:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-10T23:56:37.409889+00:00",
   "learning": [
-    {"kind": "paper", "title": "一颗隐藏在公开数据中的新矮行星 | A\\", "source": "linuxdo", "url": "https://linux.do/t/topic/3326790"},
-    {"kind": "paper", "title": "谷歌论文：破解比特币私钥需13台互联量子计算机 目前无实际威胁", "source": "linuxdo", "url": "https://linux.do/t/topic/3331402"},
-    {"kind": "paper", "title": "MiniMax 发布 MGraph 论文：提高万卡 GPU 集群训练效率", "source": "linuxdo", "url": "https://linux.do/t/topic/3332500"},
-    {"kind": "paper", "title": "MiMiMo：将循环语言模型扩展至 700B HySparse2（类 YOCO + 混合稀疏）", "source": "linuxdo", "url": "https://linux.do/t/topic/3332168"},
-    {"kind": "tutorial", "title": "Claude MAX 极其简单网页改美区价格教程", "source": "v2ex", "url": "https://www.v2ex.com/t/1263467"}
+    {"kind": "tutorial", "title": "【Netcup EOS 图文教程】从零开机、绑定独立公网IP、配置ACL及ROOT远程登录", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1120855-1"},
+    {"kind": "tutorial", "title": "关于谷歌日区学生全攻略贴，你想要知道的这里都有", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1118003-1"},
+    {"kind": "paper", "title": "Anthropic 试验：社科研究者用 Claude Code 后新项目多 14%，论文产出没有明显增加", "source": "linuxdo", "url": "https://linux.do/t/topic/3322035"},
+    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"},
+    {"kind": "paper", "title": "用Antigravity+Gemini 4 Neon，Agent在24小时内跑完从训练到论文的完整流程", "source": "x", "url": "https://x.com/Gorden_Sun/status/2129516489418080546"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "Vultr 新客 $300 免费额度（30天）", "offer": "Vultr 新用户可获得最高 $300 额度，有效期30天，可用于 GPU 实例。", "url": "https://cloudpickguide.com/free-cloud-gpu-credits/", "value": "约$300额度，有效期30天", "type": "trial"},
-    {"title": "AWS 新客最高 $200 免费额度", "offer": "新客户在 Free plan 下最高可获得 $200 额度，6个月后结束。", "url": "https://askgpu.com/free-vps-tiers-oracle-aws-google-azure/", "value": "约$200额度", "type": "trial"},
-    {"title": "Bankwest 虚拟卡最高 $40 返现", "offer": "开立 Easy Transaction Account 并创建虚拟卡，最高可获 $40 返现。", "url": "https://www.bankwest.com.au/virtual-cards", "value": "最高$40返现", "type": "free"}
+    {"title": "Vultr 新用户最高 $300 额度（30天）", "offer": "新用户最高可获 $300 额度，有效期 30 天，可用于 GPU 实例，约可跑 125 小时 A100 80GB", "url": "https://cloudpickguide.com/free-cloud-gpu-credits/", "value": "约$300额度，有效期30天", "type": "trial"},
+    {"title": "Wiro 学生版最高$200免费 AI 额度", "offer": "在读学生最高可得$200 Wiro 额度，可用于1000+模型，包括 Sora 2 和 Veo 3.1", "url": "https://www.aipromonow.com/en/promos/wiro-students-up-to-200-free-ai-credits", "value": "最高约$200 Wiro 额度", "type": "free"},
+    {"title": "Oya 注册赠送 $10 额度", "offer": "注册得 $5 额度，连接 GitHub 再得 $5，共 $10 起步额度，无需绑卡", "url": "https://that.promo/for-devs", "value": "约$10额度", "type": "free"}
   ]
 }
