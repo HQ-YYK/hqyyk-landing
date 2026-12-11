@@ -35,7 +35,7 @@ API_KEY="$(cat "$KEY_FILE")"
 # 去掉首尾空白/换行
 API_KEY="$(printf '%s' "$API_KEY" | tr -d '[:space:]')"
 if [ -z "$API_KEY" ]; then echo "ERROR: API key file is empty: $KEY_FILE" >&2; exit 1; fi
-case "$API_KEY" in ptlc_*) ;; *) echo "ERROR: API key does not start with ptlc_ (need a Client API key, not Application key)" >&2; exit 1;; esac
+case "$API_KEY" in ptlc_*|hydro_*) ;; *) echo "ERROR: API key does not start with ptlc_ or hydro_ (need a Client API key, not Application key)" >&2; exit 1;; esac
 
 AUTH=(-H "Authorization: Bearer $API_KEY" -H "Accept: application/json" -H "Content-Type: application/json")
 
