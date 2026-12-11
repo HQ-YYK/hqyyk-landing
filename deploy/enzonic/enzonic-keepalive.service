@@ -1,0 +1,8 @@
+[Unit]
+Description=Enzonic Twilight Meadow keepalive
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /root/enzonic-keepalive.sh
