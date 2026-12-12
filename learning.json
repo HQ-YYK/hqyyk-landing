@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-11T23:56:24.946187+00:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-12T23:56:06.323589+00:00",
   "learning": [
-    {"kind": "paper", "title": "Anthropic 论文：多数情景 2028 年底 AI 能力指数超 300", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1122346-1"},
-    {"kind": "tutorial", "title": "非日区 Google 账号如何通过新建日本付款资料购买日本学生优惠", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1122435-1"},
-    {"kind": "tutorial", "title": "大家是如何让多个AI协同工作的？目前手上有Gemini Neon和Codex GPT;", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1123313-1"},
+    {"kind": "paper", "title": "Google Research 声称解决了平衡布尔设定下关于对称 q-稳定性的核心未解猜想", "source": "linuxdo", "url": "https://linux.do/t/topic/3350452"},
     {"kind": "paper", "title": "Anthropic 试验：社科研究者用 Claude Code 后新项目多 14%，论文产出没有明显增加", "source": "linuxdo", "url": "https://linux.do/t/topic/3322035"},
-    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"}
+    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"},
+    {"kind": "paper", "title": "用Antigravity+Gemini 4 Neon，Agent在24小时内跑完从训练到论文的完整流程", "source": "x", "url": "https://x.com/Gorden_Sun/status/2129516489418080546"},
+    {"kind": "paper", "title": "我做了个 Edge 网页批注和 AI 伴读扩展 Readless，v1.0 刚过审上架", "source": "v2ex", "url": "https://www.v2ex.com/t/1262866"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "NHN Cloud 初创企业额度", "offer": "初创企业可获 KRW 10M 前期额度，最高分阶段可达 KRW 54M。", "url": "https://freeaihub.org/en/", "value": "KRW 10M 前期额度，约$6,900（按汇率估算）；最高分阶段 KRW 54M", "type": "free"},
-    {"title": "NHN Cloud 初创企业云积分", "offer": "初创企业可获 1000 万韩元云积分，最高分阶段可达 5400 万韩元", "url": "https://freeaihub.org/en/", "value": "约$6,800（首笔1000万韩元；最高5400万韩元约$36,700）", "type": "free"},
-    {"title": "MLH 黑客周免费1个月 X Premium", "offer": "免费1个月 X Premium，正常价格为$30/月", "url": "https://www.aipromonow.com/en/deals?tag=%E5%85%8D%E8%B4%B9&status=active", "value": "约$30（1个月，正常$30/月）", "type": "trial"}
+    {"title": "GitHub 学生开发者包", "offer": "包含 $100 Azure 额度，以及 Heroku 每月 $13、持续 24 个月的权益等学生优惠。", "url": "https://perq.sh/packs/student-ai-pack", "value": "约 $412+（$100 Azure + $13×24 个月 Heroku）", "type": "free"},
+    {"title": "Modal 每月 $30 GPU 额度", "offer": "Modal 每月包含 $30 平台额度，可用于按秒计量的 GPU 算力。", "url": "https://buildaicurrent.com/free-gpu-credits/", "value": "$30/月免费额度，持续一年约$360", "type": "free"},
+    {"title": "NVIDIA NIM 120+模型免费1年", "offer": "免费使用120+开源模型（含DeepSeek R1/V3、Llama、Qwen）一年", "url": "https://youmind.com/landing/x-viral-articles/free-access-major-ai-list", "value": "免费1年；官方美元价值未说明，valueScore为估算", "type": "free"}
   ]
 }
