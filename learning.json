@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-12T23:56:06.323589+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-13T23:56:02.830801+00:00",
   "learning": [
-    {"kind": "paper", "title": "Google Research 声称解决了平衡布尔设定下关于对称 q-稳定性的核心未解猜想", "source": "linuxdo", "url": "https://linux.do/t/topic/3350452"},
+    {"kind": "tutorial", "title": "[教程]没有苹果手机没有安卓手机只有华为，怎么给 Claude/chatgpt 充值（防自己忘了）", "source": "v2ex", "url": "https://www.v2ex.com/t/1264331"},
     {"kind": "paper", "title": "Anthropic 试验：社科研究者用 Claude Code 后新项目多 14%，论文产出没有明显增加", "source": "linuxdo", "url": "https://linux.do/t/topic/3322035"},
     {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"},
     {"kind": "paper", "title": "用Antigravity+Gemini 4 Neon，Agent在24小时内跑完从训练到论文的完整流程", "source": "x", "url": "https://x.com/Gorden_Sun/status/2129516489418080546"},
@@ -10,8 +10,8 @@
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "GitHub 学生开发者包", "offer": "包含 $100 Azure 额度，以及 Heroku 每月 $13、持续 24 个月的权益等学生优惠。", "url": "https://perq.sh/packs/student-ai-pack", "value": "约 $412+（$100 Azure + $13×24 个月 Heroku）", "type": "free"},
-    {"title": "Modal 每月 $30 GPU 额度", "offer": "Modal 每月包含 $30 平台额度，可用于按秒计量的 GPU 算力。", "url": "https://buildaicurrent.com/free-gpu-credits/", "value": "$30/月免费额度，持续一年约$360", "type": "free"},
-    {"title": "NVIDIA NIM 120+模型免费1年", "offer": "免费使用120+开源模型（含DeepSeek R1/V3、Llama、Qwen）一年", "url": "https://youmind.com/landing/x-viral-articles/free-access-major-ai-list", "value": "免费1年；官方美元价值未说明，valueScore为估算", "type": "free"}
+    {"title": "Google for Startups Cloud Program 云额度", "offer": "Seed 至 Series A 初创公司可获 $200,000 云额度，AI 优先初创公司最高 $350,000；预融资 MVP 可获 $2,000", "url": "https://free.fru.dev/", "value": "按较易达到的预融资 MVP 档 $2,000 估算，符合更高阶段条件时额度更高", "type": "free"},
+    {"title": "Cloudflare for Startups 云服务额度", "offer": "按融资阶段提供 10,000、100,000 或 350,000 美元的 Cloudflare 按量服务额度，有效期1年。", "url": "https://free.fru.dev/", "value": "约 $10,000-$350,000 Cloudflare 服务额度，有效期1年", "type": "free"},
+    {"title": "BMO 加拿大新来者最高 $1,100 奖励", "offer": "加拿大五大行新来者优惠对比中，BMO 现金奖励最高 $1,100", "url": "https://www.settlecanada.ca/banking/big-5-newcomer-offers/", "value": "最高$1,100（原文以$计，实际金额取决于满足的奖励档位）", "type": "free"}
   ]
 }
