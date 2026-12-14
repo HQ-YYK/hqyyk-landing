@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-13T23:56:02.830801+00:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-14T23:56:27.030131+00:00",
   "learning": [
-    {"kind": "tutorial", "title": "[教程]没有苹果手机没有安卓手机只有华为，怎么给 Claude/chatgpt 充值（防自己忘了）", "source": "v2ex", "url": "https://www.v2ex.com/t/1264331"},
+    {"kind": "paper", "title": "浙大孙俊涵 宣称攻破了JEPA", "source": "linuxdo", "url": "https://linux.do/t/topic/3361430"},
+    {"kind": "tutorial", "title": "gpt和ds模型分享-HUB小教程", "source": "linuxdo", "url": "https://linux.do/t/topic/3362443"},
+    {"kind": "tutorial", "title": "Deepseek1214正式推出 先前测试了在claudecode与DSH1017各自的表现力 那1214如何呢（雨夜便利店建模）（做了MAX与low两个思考强度的测试）（两次测试的结果让我觉得1214是一个很神秘的模型）", "source": "linuxdo", "url": "https://linux.do/t/topic/3362370"},
     {"kind": "paper", "title": "Anthropic 试验：社科研究者用 Claude Code 后新项目多 14%，论文产出没有明显增加", "source": "linuxdo", "url": "https://linux.do/t/topic/3322035"},
-    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"},
-    {"kind": "paper", "title": "用Antigravity+Gemini 4 Neon，Agent在24小时内跑完从训练到论文的完整流程", "source": "x", "url": "https://x.com/Gorden_Sun/status/2129516489418080546"},
-    {"kind": "paper", "title": "我做了个 Edge 网页批注和 AI 伴读扩展 Readless，v1.0 刚过审上架", "source": "v2ex", "url": "https://www.v2ex.com/t/1262866"}
+    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "Google for Startups Cloud Program 云额度", "offer": "Seed 至 Series A 初创公司可获 $200,000 云额度，AI 优先初创公司最高 $350,000；预融资 MVP 可获 $2,000", "url": "https://free.fru.dev/", "value": "按较易达到的预融资 MVP 档 $2,000 估算，符合更高阶段条件时额度更高", "type": "free"},
-    {"title": "Cloudflare for Startups 云服务额度", "offer": "按融资阶段提供 10,000、100,000 或 350,000 美元的 Cloudflare 按量服务额度，有效期1年。", "url": "https://free.fru.dev/", "value": "约 $10,000-$350,000 Cloudflare 服务额度，有效期1年", "type": "free"},
-    {"title": "BMO 加拿大新来者最高 $1,100 奖励", "offer": "加拿大五大行新来者优惠对比中，BMO 现金奖励最高 $1,100", "url": "https://www.settlecanada.ca/banking/big-5-newcomer-offers/", "value": "最高$1,100（原文以$计，实际金额取决于满足的奖励档位）", "type": "free"}
+    {"title": "AWS Activate 初创企业额度", "offer": "初创企业可获得 $5,000–$200,000 的一次性 AWS Activate 额度", "url": "https://aipickora.top/en", "value": "约 $5,000–$200,000 额度（一次性）", "type": "free"},
+    {"title": "Runpod Starter $1,000 GPU 额度", "offer": "为符合条件的初创团队提供 $1,000 Runpod GPU 额度", "url": "https://thegrantindex.com/guides/free-gpu-credits-for-startups/", "value": "约 $1,000 GPU 额度", "type": "free"},
+    {"title": "Runpod Starter 创业 GPU 额度 $1,000", "offer": "Runpod Starter 为符合条件的创业团队提供 $1,000 免费 GPU 额度", "url": "https://thegrantindex.com/guides/free-gpu-credits-for-startups/", "value": "$1,000 GPU额度", "type": "free"}
   ]
 }
