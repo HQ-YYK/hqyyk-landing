@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-14T23:56:27.030131+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T23:56:26.425257+00:00",
   "learning": [
-    {"kind": "paper", "title": "浙大孙俊涵 宣称攻破了JEPA", "source": "linuxdo", "url": "https://linux.do/t/topic/3361430"},
-    {"kind": "tutorial", "title": "gpt和ds模型分享-HUB小教程", "source": "linuxdo", "url": "https://linux.do/t/topic/3362443"},
-    {"kind": "tutorial", "title": "Deepseek1214正式推出 先前测试了在claudecode与DSH1017各自的表现力 那1214如何呢（雨夜便利店建模）（做了MAX与low两个思考强度的测试）（两次测试的结果让我觉得1214是一个很神秘的模型）", "source": "linuxdo", "url": "https://linux.do/t/topic/3362370"},
+    {"kind": "tutorial", "title": "突然发现 Claude Code 如何统计用了多少词元 Token。Windows PowerShell", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1132386-1"},
     {"kind": "paper", "title": "Anthropic 试验：社科研究者用 Claude Code 后新项目多 14%，论文产出没有明显增加", "source": "linuxdo", "url": "https://linux.do/t/topic/3322035"},
-    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"}
+    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"},
+    {"kind": "paper", "title": "用Antigravity+Gemini 4 Neon，Agent在24小时内跑完从训练到论文的完整流程", "source": "x", "url": "https://x.com/Gorden_Sun/status/2129516489418080546"},
+    {"kind": "paper", "title": "Opus 5.5 标价价差高达 27.1 倍，最便宜的节点真的省钱吗？", "source": "v2ex", "url": "https://www.v2ex.com/t/1263641"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "AWS Activate 初创企业额度", "offer": "初创企业可获得 $5,000–$200,000 的一次性 AWS Activate 额度", "url": "https://aipickora.top/en", "value": "约 $5,000–$200,000 额度（一次性）", "type": "free"},
-    {"title": "Runpod Starter $1,000 GPU 额度", "offer": "为符合条件的初创团队提供 $1,000 Runpod GPU 额度", "url": "https://thegrantindex.com/guides/free-gpu-credits-for-startups/", "value": "约 $1,000 GPU 额度", "type": "free"},
-    {"title": "Runpod Starter 创业 GPU 额度 $1,000", "offer": "Runpod Starter 为符合条件的创业团队提供 $1,000 免费 GPU 额度", "url": "https://thegrantindex.com/guides/free-gpu-credits-for-startups/", "value": "$1,000 GPU额度", "type": "free"}
+    {"title": "Vonage for Startups API 额度", "offer": "Vonage for Startups 提供最高 $75,000 的通讯 API 额度", "url": "https://that.promo/for-devs", "value": "最高约 $75,000 API 额度", "type": "free"},
+    {"title": "Gemini Agent 免费开放", "offer": "Google 在美国、加拿大、澳大利亚和韩国向符合资格用户免费推出 Gemini agent，可在后台致电商家和购物", "url": "https://gsmglobalnews.com/article/d20261214-geminiagent1.html", "value": "免费开放，具体价值未知", "type": "free"},
+    {"title": "AWS Lambda Always-Free 免费层", "offer": "每月免费 100 万次请求和 400,000 GB-秒计算量", "url": "https://freetiertracker.com/cloud-always-free/", "value": "每月 1M 请求 + 400,000 GB-秒，按量价粗估约 $7/月", "type": "free"}
   ]
 }
