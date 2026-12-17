@@ -1,6 +1,6 @@
-{"date": "2026-12-16", "generated_at": "2026-12-16 07:57:51 +08:00","items":[
-{"category":"多模态","excerpt":"格灵深瞳与 LMMs-Lab 在 12 月 14 日联合发布的这套权重，同时处理实时视频流理解与长录像离线复盘。流式成绩先别照单全收：它用 24 fps 输入评测，对比模型只用了 1 fps。","id":"ca7a9506-c70f-46b3-8fb0-8d6c822d360d","title":"LLaVA-OneVision-2.5 的 4B 权重已开源","url":"https://ai.synthepulse.app/stories/22921-deepglint-and-lmms-lab-jointly-release-edge-side"},
-{"category":"计算机视觉","excerpt":"12 月 10 日提交的 RF-Keypoint 把姿态估计做成纯 ViT，骨干只在通用网络图像上预训练。它给每个关键点预测连续的高斯混合密度再寻峰读出位置，省掉了手调热图带宽这一步。","id":"6ccecc78-b52b-45a9-b2b4-77a7743bbe9c","title":"RF-Keypoint 用四十分之一算力超过 Sapiens-2B","url":"https://arxiv.org/abs/2612.15952"},
-{"category":"大模型","excerpt":"12 月 14 日这一版没有改 API 接口，现有调用可以直接沿用。它把力气放在 Agent 侧，能并行发出工具调用来更快收尾任务。","id":"817fa30f-0c72-4daf-9de6-e9d111775a4e","title":"DeepSeek-V4.1-Flash-1214 已上线 API","url":"https://maxassistant.app/en/news/releases/ai-radar-2026-12-14/"},
-{"category":"免费算力","excerpt":"Sandscale 官方定价页现在仍列着免费层，每月含 100 小时、最多同时跑 3 台隔离 microVM。额度用完后新 box 只能等下月续额，免费层没有超额续跑这一档。","id":"2f74987c-2a7f-4db3-afcd-f502fd6819b9","title":"Sandscale 免费层每月给 100 vCPU·小时沙箱","url":"https://sandscale.dev/pricing"}
+{"date": "2026-12-17", "generated_at": "2026-12-17 08:05:22 +08:00","items":[
+{"category":"计算机视觉","excerpt":"12月16日放出的 UniBody 权重 能从一张照片重建每个人的全身三维网格，连手和脚一起算。它的办法是删掉单独的手部解码器和手写融合规则，把身体与两块小手部裁剪交给同一个解码器，视觉 token 只剩教师模型的约三分之一。","id":"2fa9ade3-224d-46af-a0df-a9a8700ab53f","title":"UniBody 权重已放出，单图重建全身三维网格","url":"https://huggingface.co/DaraV/UniBody"},
+{"category":"agent 工作流","excerpt":"12 月 15 日更新的 agent-offload 让旗舰模型留在主线程里，把大文件读取和 diff 审查派给本机已装的便宜 Agent CLI。这样不用在对话中途换模型，主线程的前缀 KV 缓存也不会被打断。","id":"c14ece73-0108-4160-a248-cf82b24375ff","title":"agent-offload 把重活分给便宜的本地 Agent","url":"https://github.com/JazzuLu/agent-offload"},
+{"category":"免费服务器","excerpt":"12 月 14 日的汇总称，smol machines 新号一次性送 100 美元额度，免绑卡最多开 4 台、每台至多 4 vCPU，闲置会自动休眠。官网首页却写着首次付款才加 10 美元注册额度，所以这笔钱到账前别把机器当长期免费机规划。","id":"d18c4e4c-33d9-4f21-89f0-2d7a35afe239","title":"smol machines 的 100 美元额度口径对不上","url":"https://smolmachines.com/"},
+{"category":"多模态","excerpt":"12月15日发布的 Lyria 4 在生成音频前先规划带时间戳的歌曲结构。它还支持用 5 到 20 秒的音频片段作参考。","id":"1b2e625a-79b1-4d84-a087-50d53fd85aff","title":"Lyria 4 能生成五分钟歌曲","url":"https://aibriefs.news/briefing/2026-12-16"}
 ]}
