@@ -1,17 +1,15 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T00:02:55.773153+00:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-17T23:56:32.760287+00:00",
   "learning": [
+    {"kind": "paper", "title": "一段提示词让 GPT-6.3 Astra 少写点「学位论文」", "source": "linuxdo", "url": "https://linux.do/t/topic/3378383"},
+    {"kind": "tutorial", "title": "白嫖 5GB 磁盘 + 自定义域名！极简探针免费部署，Cloady 与 Railway 小白级教程", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1134426-1"},
+    {"kind": "tutorial", "title": "跟着教程去开了一个香港CDT，感觉整个世界都清爽了", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1136027-1"},
     {"kind": "paper", "title": "Anthropic 试验：社科研究者用 Claude Code 后新项目多 14%，论文产出没有明显增加", "source": "linuxdo", "url": "https://linux.do/t/topic/3322035"},
-    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"},
-    {"kind": "paper", "title": "用Antigravity+Gemini 4 Neon，Agent在24小时内跑完从训练到论文的完整流程", "source": "x", "url": "https://x.com/Gorden_Sun/status/2129516489418080546"},
-    {"kind": "paper", "title": "Opus 5.5 标价价差高达 27.1 倍，最便宜的节点真的省钱吗？", "source": "v2ex", "url": "https://www.v2ex.com/t/1263641"},
-    {"kind": "paper", "title": "我做了个 Edge 网页批注和 AI 伴读扩展 Readless，v1.0 刚过审上架", "source": "v2ex", "url": "https://www.v2ex.com/t/1262866"}
+    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "AWS 新客最高 $200 云额度", "offer": "新AWS客户可获得最高$200额度：注册得$100，6个月内再赚取最高$100", "url": "https://perq.sh/packs/bootstrapped-no-application-pack", "value": "最高$200额度", "type": "free"},
-    {"title": "Google GenAI 与 Cloud 月度额度", "offer": "Google 提供每月 $10 的 GenAI 与 Cloud 额度", "url": "https://perq.sh/blog/llm-api-ai-credits-guide", "value": "$10/月额度", "type": "free"},
-    {"title": "RedotPay 注册奖励 5 USDs", "offer": "注册可获 5 USDs 奖励，另付费 Pro 用户通过 Apple Pay/Google Pay 消费可享 3% 返现（每月最高 18 USDs）", "url": "https://www.ucardcrypto.com/card/redotpay/", "value": "注册奖励约 $5", "type": "free"}
+    {"title": "Microsoft Azure 12个月免费VM", "offer": "Azure提供12个月免费的burstable虚拟机。", "url": "https://cloudnews.tech/oracle-cloud-free-tier-2026-aws-google-azure-comparison/", "value": "12个月免费小VM，年化估算约$90（来源未标金额）", "type": "trial"}
   ]
 }
