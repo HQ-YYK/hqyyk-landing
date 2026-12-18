@@ -1,6 +1,5 @@
-{"date": "2026-12-18", "generated_at": "2026-12-18 07:57:49 +08:00","items":[
-{"category":"agent 工作流","excerpt":"Agent Plugins 1.1 把可执行钩子与技能、MCP 服务器配置打进同一个插件包。不同客户端的文件编辑被统一描述成 file.modify，编辑后跑检查的脚本读同一字段就能复用。","id":"4ae95645-ba75-41e4-b7bf-3189c5093db4","title":"Agent Plugins 1.1 让钩子跨客户端复用","url":"https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents"},
-{"category":"大模型","excerpt":"Google 12月16日发布了 Gemini Live Duplex 1 与 Gemini Live 1，前者开口说话时仍持续看着摄像头或屏幕画面。它把输入音频、实时视频和自己的语音织成一条连续流，所以能在你说到一半时插话纠错，而不必等一轮对话结束。","id":"a9c19450-e66b-4d61-83b4-fcdc9e5c3ed3","title":"Gemini Live Duplex 1 能边看边听边说","url":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"},
-{"category":"免费服务器","excerpt":"申请要拿自有域名过项目审核，通过后排队等每天放出的名额。代价是首页一直挂着它的 credit 链接，代理和 VPN 也被明文禁止。","id":"8780a808-d259-458b-882c-a967b207ff96","title":"Simafri 免费 VPS 无到期日，免卡带 root","url":"https://www.simafri.com/en/free-vps/"},
-{"category":"大模型","excerpt":"DeepSeek 已在 12 月 14 日把 V4.1-Flash-1214 的权重以 MIT 许可证开源。这版靠并行工具调用减少等待工具返回的轮数，端到端耗时明显缩短。","id":"1ce425fc-97a8-4613-9cba-bded7d070d23","title":"DeepSeek V4.1-Flash-1214 开源，API 价格不变","url":"https://blog.jumpnode.win/blog/ai-tech-market-daily-2026-12-15/"}
+{"date": "2026-12-19", "generated_at": "2026-12-19 07:57:36 +08:00","items":[
+{"category":"多模态","excerpt":"它把文本、图片、音频和有声视频放进同一个向量空间，检索时不用先把声音转成文字。最小的 0.9B 版还提供 GGUF 运行时，能在本地 PC 或移动端 CPU 上跑。","id":"9a41a2e1-a3ae-49ae-991a-0ab9a00abe3c","title":"腾讯开源全模态向量模型 WeMM-Embedding-Omni","url":"https://lewlh.github.io/papers/2026/12/17/WeMM-Embedding-Omni/"},
+{"category":"大模型","excerpt":"马斯克 12 月 18 日说，1.7 万亿参数的 Grok 4.8 正在强化学习，下周上线。真正的押注在后面：循环架构的 Grok 4.9 约三到四周后发布，同一组网络层会重复跑几遍再输出。","id":"67986e89-bc6f-4fcc-8880-0052067922aa","title":"Grok 4.8 下周发布，马斯克称还不是领先模型","url":"https://www.blocktempo.com/musk-grok-48-next-week-looped-36t-model-christmas-training/"},
+{"category":"免费 api","excerpt":"AI智库12月18日的更新新增了哔哩哔哩 Index-Translate，并标注已实测可调。同页提醒国内平台的免费额度几乎都要实名，这条免注册的门槛反而成了它最省事的地方。","id":"66138c9c-bd6b-4680-ac49-1ddf1b51813a","title":"哔哩哔哩翻译 API 免注册免 Key","url":"https://ai-zhiku.com/free/?utm_source=aizhiku&utm_medium=family-bar"}
 ]}
