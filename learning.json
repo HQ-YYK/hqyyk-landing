@@ -1,15 +1,17 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-17T23:56:32.760287+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-18T23:56:15.553028+00:00",
   "learning": [
-    {"kind": "paper", "title": "一段提示词让 GPT-6.3 Astra 少写点「学位论文」", "source": "linuxdo", "url": "https://linux.do/t/topic/3378383"},
-    {"kind": "tutorial", "title": "白嫖 5GB 磁盘 + 自定义域名！极简探针免费部署，Cloady 与 Railway 小白级教程", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1134426-1"},
-    {"kind": "tutorial", "title": "跟着教程去开了一个香港CDT，感觉整个世界都清爽了", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1136027-1"},
-    {"kind": "paper", "title": "Anthropic 试验：社科研究者用 Claude Code 后新项目多 14%，论文产出没有明显增加", "source": "linuxdo", "url": "https://linux.do/t/topic/3322035"},
-    {"kind": "paper", "title": "用 AI 复活步步高学习电脑、把博客塞进终端，还“随手”投了篇 DCC 论文：我的近期 AI 使用记录", "source": "v2ex", "url": "https://www.v2ex.com/t/1261096"}
+    {"kind": "paper", "title": "JEPA相关代码与权重开源（非Junhan Sun宣称的JEPA）", "source": "linuxdo", "url": "https://linux.do/t/topic/3387144"},
+    {"kind": "tutorial", "title": "如何把 Claude 调教成专业设计工作室？", "source": "x", "url": "https://x.com/EianLu/status/2133819561443307950"},
+    {"kind": "tutorial", "title": "聊聊我是怎么给 Muse 破甲的，附四个核心文件配置模板", "source": "linuxdo", "url": "https://linux.do/t/topic/3386702"},
+    {"kind": "paper", "title": "标价 35 折的 AI 中转，实测比官方直连贵 5.5 倍：算清大模型的真实账单", "source": "v2ex", "url": "https://www.v2ex.com/t/1263970"},
+    {"kind": "paper", "title": "Anthropic 试验：社科研究者用 Claude Code 后新项目多 14%，论文产出没有明显增加", "source": "linuxdo", "url": "https://linux.do/t/topic/3322035"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "Microsoft Azure 12个月免费VM", "offer": "Azure提供12个月免费的burstable虚拟机。", "url": "https://cloudnews.tech/oracle-cloud-free-tier-2026-aws-google-azure-comparison/", "value": "12个月免费小VM，年化估算约$90（来源未标金额）", "type": "trial"}
+    {"title": "Algolia $10,000 开发者额度", "offer": "提供 $10,000 Algolia credits，有效期 12 个月", "url": "https://perq.sh/category/dev-tools", "value": "$10,000 额度，有效期12个月（摘要明示）", "type": "free"},
+    {"title": "Algolia $10,000额度", "offer": "提供价值$10,000的Algolia额度，有效期12个月", "url": "https://perq.sh/category/dev-tools", "value": "$10,000额度，有效期12个月", "type": "free"},
+    {"title": "Claude Team 标准席位免费12个月", "offer": "Claude Team 标准席位 $0/月（原价 $20/月）共12个月，每组1–25个席位；Premium 席位 $15/月", "url": "https://that.promo/all?program=none", "value": "每席约 $240（$20×12），25席最高约 $6,000", "type": "free"}
   ]
 }
