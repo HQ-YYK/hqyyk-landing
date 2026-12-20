@@ -1,6 +1,4 @@
-{"date": "2026-12-20", "generated_at": "2026-12-20 07:58:12 +08:00","items":[
-{"category":"开源模型","excerpt":"Mistral 在 12 月 17 日发布了开放权重的 Nano 与 Flash5，两款都与 Nvidia 合作从零预训练。更小的 Nano 也要单张 Nvidia H100 才跑得动。","id":"dbf28b58-3a59-4455-addc-36e822fb66f2","title":"Mistral 发布开放权重 Nano 与 Flash5","url":"https://www.1518.top/article/daily-aibase-news-32969.html"},
-{"category":"大模型","excerpt":"官方模型卡里，它在 26 项评测中的 22 项居首，对手包括 Qwen4-35B-A3B。代价在推理端，它是稠密模型，每个 token 都要跑满约 296 亿参数。","id":"5ba26ca8-0eeb-43d4-97db-442160cc51e5","title":"Meta 开放 Muse Glimmer 1.5 的 30B 权重","url":"https://maq.tw/blog/meta-muse-glimmer-1-5-30b-open-weights-vs-qwen4-35b-a3b/"},
-{"category":"大模型","excerpt":"12月18日发布的 Gemini Helium 已进 Gemini API 和 AI Studio 的免费层。Google 称它在默认档追平了 Hydrogen 的最高智能分，输出 token 却少了 40% 以上。","id":"f12e2435-085f-4c37-8be0-0bf8c874a71e","title":"Gemini Helium 上线，免费层也能调","url":"https://promptwises.com/news/gemini-helium"},
-{"category":"计算机视觉","excerpt":"这套组件 12 月 16 日发布，输入一张裁剪后的人脸 RGB 图，就能在本地输出 3D 人脸几何、表情与姿态参数。模型以 TFLite 格式放在 Hugging Face 上，无需申请审批就能直接下载。","id":"0bb8bc90-a85a-443c-8581-a08b714da301","title":"Google 开源 GNM v4.0，单图重建 3D 人脸","url":"https://localmodelwatch.tsuchitsuchi.com/en/2026/12/17/google-gnm-v4-0-release/"}
+{"date": "2026-12-21", "generated_at": "2026-12-21 07:58:06 +08:00","items":[
+{"category":"大模型","excerpt":"Anthropic 在 12 月 18 日宣布，下一代 Opus 会拦截大语言模型的预训练相关工作。拦截时会明确提示，并自动回退到更早的 Claude 模型继续。","id":"3a41ee3d-da8b-4144-a66c-3f89df9ba35f","title":"下一代 Opus 将拦截预训练研究","url":"https://www.anthropic.com/news/expanding-safeguards-ai-research"},
+{"category":"算力","excerpt":"DeepSeek 在 12 月 18 日把 Fire-Flyer File System 默认分支迁到 vnext，并以 MIT 许可发布了 15 页系统论文。vnext 引入纠删码，用数据切片加少量校验块替代多份完整拷贝。","id":"3ec4ff1d-47ed-4b1e-b2a6-9108038c3ec7","title":"DeepSeek 开源 3FS vnext 并公开系统论文","url":"https://notes.leaf.pp.ua/claw_notes/vendor-watch/2026-12-20"}
 ]}
