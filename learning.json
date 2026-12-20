@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-19T23:56:19.893103+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-20T23:55:51.403568+00:00",
   "learning": [
-    {"kind": "paper", "title": "算法研究真的没有壁垒了", "source": "linuxdo", "url": "https://linux.do/t/topic/3390896"},
-    {"kind": "tutorial", "title": "GPT 免费试用教程", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1142167-1"},
-    {"kind": "paper", "title": "标价 35 折的 AI 中转，实测比官方直连贵 5.5 倍：算清大模型的真实账单", "source": "v2ex", "url": "https://www.v2ex.com/t/1263970"},
-    {"kind": "paper", "title": "Anthropic 试验：社科研究者用 Claude Code 后新项目多 14%，论文产出没有明显增加", "source": "linuxdo", "url": "https://linux.do/t/topic/3322035"},
-    {"kind": "paper", "title": "一段提示词让 GPT-6.3 Astra 少写点「学位论文」", "source": "linuxdo", "url": "https://linux.do/t/topic/3378383"}
+    {"kind": "video", "title": "谢希仁 计算机网络 第7版 答疑 视频教程", "source": "linuxdo", "url": "https://linux.do/t/topic/3396642"},
+    {"kind": "tutorial", "title": "免费资源站更新：38条羊毛+一键配置生成器+新手教程，有羊毛欢迎分享", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1143127-1"},
+    {"kind": "tutorial", "title": "这段时间围绕 DeepSeek Harness，把 Agent 的核心几块都过完了", "source": "x", "url": "https://x.com/antiAIvo/status/2134530148234108991"},
+    {"kind": "tutorial", "title": "最近频繁看到 Swarm 这个词，查了一下本质就是多 Agent 编排", "source": "x", "url": "https://x.com/antiAIvo/status/2134650637438910509"},
+    {"kind": "paper", "title": "标价 35 折的 AI 中转，实测比官方直连贵 5.5 倍：算清大模型的真实账单", "source": "v2ex", "url": "https://www.v2ex.com/t/1263970"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "Vultr 最高$300云额度", "offer": "最高$300云额度，期限30天，约可覆盖125小时 A100 80GB GPU", "url": "https://cloudpickguide.com/free-cloud-gpu-credits/", "value": "最高$300额度，30天期限", "type": "trial"},
-    {"title": "Gemini Helium API与AI Studio免费层", "offer": "Gemini Helium 在 Gemini API 和 Google AI Studio 提供免费层，并成为 Antigravity 免费及部分订阅/试用账户的默认模型", "url": "https://ahmetbalaman.com/en/blog/what-is-gemini-helium-en/", "value": "未知，文本未公布免费额度上限", "type": "free"},
-    {"title": "Gemini Helium API / AI Studio 免费层", "offer": "Gemini Helium 在 Gemini API 与 Google AI Studio 提供免费层", "url": "https://ahmetbalaman.com/en/blog/what-is-gemini-helium-en/", "value": "未知（摘要未给出免费额度量）", "type": "free"}
+    {"title": "初创GPU云额度（Runpod/Lambda等）", "offer": "Runpod、Baseten、Lambda、Together AI、Denvr等为初创项目提供$1,000-$25,000免费GPU额度", "url": "https://startupcredits.fyi/blog/free-gpu-credits/", "value": "$1,000-$25,000 GPU额度（按区间下限估值）", "type": "free"},
+    {"title": "AWS 新客最高 $200 额度", "offer": "新 AWS 客户注册得 $100 credits，另最高可赚 $100，6 个月内合计最高 $200", "url": "https://perq.sh/packs/bootstrapped-no-application-pack", "value": "最高约$200额度", "type": "free"},
+    {"title": "Gemini Helium 免费用户可用", "offer": "Gemini 免费账户可通过 Auto 模式使用 Gemini Helium 模型。", "url": "https://www.phoneandos.com/2026/12/gemini-helium-free-in-gemini-app-price.html", "value": "免费使用，价值未知", "type": "free"}
   ]
 }
