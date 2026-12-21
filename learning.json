@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-20T23:55:51.403568+00:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-21T23:56:13.261880+00:00",
   "learning": [
-    {"kind": "video", "title": "谢希仁 计算机网络 第7版 答疑 视频教程", "source": "linuxdo", "url": "https://linux.do/t/topic/3396642"},
-    {"kind": "tutorial", "title": "免费资源站更新：38条羊毛+一键配置生成器+新手教程，有羊毛欢迎分享", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1143127-1"},
-    {"kind": "tutorial", "title": "这段时间围绕 DeepSeek Harness，把 Agent 的核心几块都过完了", "source": "x", "url": "https://x.com/antiAIvo/status/2134530148234108991"},
-    {"kind": "tutorial", "title": "最近频繁看到 Swarm 这个词，查了一下本质就是多 Agent 编排", "source": "x", "url": "https://x.com/antiAIvo/status/2134650637438910509"},
-    {"kind": "paper", "title": "标价 35 折的 AI 中转，实测比官方直连贵 5.5 倍：算清大模型的真实账单", "source": "v2ex", "url": "https://www.v2ex.com/t/1263970"}
+    {"kind": "paper", "title": "新模型 GPT-Ada 受限发布于 OpenAI Voyager 计划。", "source": "linuxdo", "url": "https://linux.do/t/topic/3403192"},
+    {"kind": "tutorial", "title": "这支视频是由Claude+GPT+Blender共同完成的，Claude负责创意和审美，GPT负责实际执行建模", "source": "x", "url": "https://x.com/EianLu/status/2134951290849591557"},
+    {"kind": "tutorial", "title": "甲骨文保号养号焚决以及避坑指南", "source": "linuxdo", "url": "https://linux.do/t/topic/3404276"},
+    {"kind": "paper", "title": "标价 35 折的 AI 中转，实测比官方直连贵 5.5 倍：算清大模型的真实账单", "source": "v2ex", "url": "https://www.v2ex.com/t/1263970"},
+    {"kind": "paper", "title": "Anthropic 试验：社科研究者用 Claude Code 后新项目多 14%，论文产出没有明显增加", "source": "linuxdo", "url": "https://linux.do/t/topic/3322035"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "初创GPU云额度（Runpod/Lambda等）", "offer": "Runpod、Baseten、Lambda、Together AI、Denvr等为初创项目提供$1,000-$25,000免费GPU额度", "url": "https://startupcredits.fyi/blog/free-gpu-credits/", "value": "$1,000-$25,000 GPU额度（按区间下限估值）", "type": "free"},
-    {"title": "AWS 新客最高 $200 额度", "offer": "新 AWS 客户注册得 $100 credits，另最高可赚 $100，6 个月内合计最高 $200", "url": "https://perq.sh/packs/bootstrapped-no-application-pack", "value": "最高约$200额度", "type": "free"},
-    {"title": "Gemini Helium 免费用户可用", "offer": "Gemini 免费账户可通过 Auto 模式使用 Gemini Helium 模型。", "url": "https://www.phoneandos.com/2026/12/gemini-helium-free-in-gemini-app-price.html", "value": "免费使用，价值未知", "type": "free"}
+    {"title": "SaladCloud 创业公司 GPU 额度", "offer": "符合资格的创业公司可获得 1,000 美元 SaladCloud 额度，有效期12个月；发布案例研究可提高至2,000美元。", "url": "https://creditforstartups.com/free/gpu-credits-for-startups", "value": "$1,000额度/12个月，发布案例研究可达$2,000", "type": "free"},
+    {"title": "Click AI Labs免费计划", "offer": "免费计划含2个并发会话、100MB存储、每月1小时托管沙盒、1小时浏览器使用和100次网络搜索", "url": "https://that.promo/for-devs?sort=added&page=4", "value": "免费层额度，美元价值未知", "type": "free"},
+    {"title": "Miro 学生免费2年", "offer": "学生优惠中 Miro 提供2年免费使用", "url": "https://aiymao.com/guides/student-ai-chat-research-tools/", "value": "免费2年，美元价值未知", "type": "free"}
   ]
 }
