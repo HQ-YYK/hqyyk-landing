@@ -1,4 +1,3 @@
-{"date": "2026-12-21", "generated_at": "2026-12-21 07:58:06 +08:00","items":[
-{"category":"大模型","excerpt":"Anthropic 在 12 月 18 日宣布，下一代 Opus 会拦截大语言模型的预训练相关工作。拦截时会明确提示，并自动回退到更早的 Claude 模型继续。","id":"3a41ee3d-da8b-4144-a66c-3f89df9ba35f","title":"下一代 Opus 将拦截预训练研究","url":"https://www.anthropic.com/news/expanding-safeguards-ai-research"},
-{"category":"算力","excerpt":"DeepSeek 在 12 月 18 日把 Fire-Flyer File System 默认分支迁到 vnext，并以 MIT 许可发布了 15 页系统论文。vnext 引入纠删码，用数据切片加少量校验块替代多份完整拷贝。","id":"3ec4ff1d-47ed-4b1e-b2a6-9108038c3ec7","title":"DeepSeek 开源 3FS vnext 并公开系统论文","url":"https://notes.leaf.pp.ua/claw_notes/vendor-watch/2026-12-20"}
-]}
+{"date": "2026-12-22", "generated_at": "2026-12-22 07:58:02 +08:00","items":[
+{"category":"多模态","excerpt":"ZDTaichu5.1-4B 走 code-as-policy 路线，把复杂任务拆成可执行的 Python 机器人控制代码。需要留意的是，RoboDojo 上 34.17% 的成功率来自未开源的专用权重。","id":"7b352ed2-eb78-4ef4-8395-ebbb7ba7c3a2","title":"ZDTaichu5.1-4B 开源，权重已上 HF 与 ModelScope","url":"https://tpsreport.news/news/zdtaichu5-1-4b-taichuai-open-source-embodied-model"},
+{"category":"免费服务器","excerpt":"12月20日的免费层复核确认，CPU Basic 虽标着 0 美元每小时，免费个人账号仍须开 PRO 才能创建 Gradio 或 Docker Space。免费账号实际能用的是静态 Space，以及每天 5 分钟的 ZeroGPU。","id":"cb3562a3-57ef-451f-b1a6-0e881045a5f0","title":"Hugging Face 免费账号建不了算力 Space","url":"https://freevpslab.com/posts/free-tier-changes-december-2026/"}]}
