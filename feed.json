@@ -1,3 +1,3 @@
-{"date": "2026-12-22", "generated_at": "2026-12-22 07:58:02 +08:00","items":[
-{"category":"多模态","excerpt":"ZDTaichu5.1-4B 走 code-as-policy 路线，把复杂任务拆成可执行的 Python 机器人控制代码。需要留意的是，RoboDojo 上 34.17% 的成功率来自未开源的专用权重。","id":"7b352ed2-eb78-4ef4-8395-ebbb7ba7c3a2","title":"ZDTaichu5.1-4B 开源，权重已上 HF 与 ModelScope","url":"https://tpsreport.news/news/zdtaichu5-1-4b-taichuai-open-source-embodied-model"},
-{"category":"免费服务器","excerpt":"12月20日的免费层复核确认，CPU Basic 虽标着 0 美元每小时，免费个人账号仍须开 PRO 才能创建 Gradio 或 Docker Space。免费账号实际能用的是静态 Space，以及每天 5 分钟的 ZeroGPU。","id":"cb3562a3-57ef-451f-b1a6-0e881045a5f0","title":"Hugging Face 免费账号建不了算力 Space","url":"https://freevpslab.com/posts/free-tier-changes-december-2026/"}]}
+{"date": "2026-12-23", "generated_at": "2026-12-23 07:57:43 +08:00","items":[
+{"category":"大模型","excerpt":"12月21日的发布里，Sonnet 5.6 成了 claude.ai 免费档的默认模型。两款模型都把 thinking 设为常开，关闭它的请求会直接报错。","id":"0bdf88f1-0753-4a32-8d5f-c6d97fa925d1","title":"Claude Opus 5.6 与 Sonnet 5.6 同价换代","url":"https://notes.leaf.pp.ua/claw_notes/vendor-watch/2026-12-22"},
+{"category":"agent 工作流","excerpt":"它的 coding agent 本身也是插件，会话里还能让 agent 当场写出新插件来扩展 Roam。但 alpha 还没有沙箱，agent 对所在机器有完全访问权限，角色权限也管不到 shell。","id":"26ecacc2-a602-4551-baaa-de96d49f6642","title":"Pi Roam 把 Agent 做成可自扩展的小型操作系统","url":"https://hub.baai.ac.cn/view/60916"}]}
