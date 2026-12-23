@@ -1,3 +1,3 @@
-{"date": "2026-12-23", "generated_at": "2026-12-23 07:57:43 +08:00","items":[
-{"category":"大模型","excerpt":"12月21日的发布里，Sonnet 5.6 成了 claude.ai 免费档的默认模型。两款模型都把 thinking 设为常开，关闭它的请求会直接报错。","id":"0bdf88f1-0753-4a32-8d5f-c6d97fa925d1","title":"Claude Opus 5.6 与 Sonnet 5.6 同价换代","url":"https://notes.leaf.pp.ua/claw_notes/vendor-watch/2026-12-22"},
-{"category":"agent 工作流","excerpt":"它的 coding agent 本身也是插件，会话里还能让 agent 当场写出新插件来扩展 Roam。但 alpha 还没有沙箱，agent 对所在机器有完全访问权限，角色权限也管不到 shell。","id":"26ecacc2-a602-4551-baaa-de96d49f6642","title":"Pi Roam 把 Agent 做成可自扩展的小型操作系统","url":"https://hub.baai.ac.cn/view/60916"}]}
+{"date": "2026-12-24", "generated_at": "2026-12-24 07:58:01 +08:00","items":[
+{"category":"免费 api","excerpt":"今天核查的 dl.new Free 用 GitHub 登录即可，额度约够 100 到 130 次典型编程 Agent 请求。这个数字按 95.5% 的 token 都是缓存上下文估算，所以频繁开新会话会明显缩水。","id":"92258e8b-3d0e-4cc8-b517-d157bf9e652c","title":"dl.new 每周免卡给 1000 万 DeepSeek token","url":"https://webmirai.com/notes/10-milho-es-de-tokens-de-ia-gra-tis-por-semana-sem-carta-o-dl-new-expl-12b04e67-6f72-4faa-86ab-cd5aa4337b64?lang=en"},
+{"category":"免费算力","excerpt":"12月23日的阿里云活动盘点说，新用户可领约一个月的指定规格 GPU 实例，用来验证模型部署和驱动环境。这轮活动到12月30日24点结束，试用到期后实例不会自动释放，超出部分会转按量计费。","id":"7fbec5a8-3f66-439f-8ae1-8cb6c7fea1cf","title":"阿里云 GPU 免费试用约一个月","url":"https://developer.aliyun.com/article/1803989"}]}
