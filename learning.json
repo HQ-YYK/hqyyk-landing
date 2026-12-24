@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-23T23:56:29.016796+00:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-24T23:56:28.937370+00:00",
   "learning": [
-    {"kind": "tutorial", "title": "创造Claude Code的工程师分享了一些关于如何更好的使用Claude Code的方法，在1小时内跑到70万+浏览。", "source": "x", "url": "https://x.com/EianLu/status/2135849448836333761"},
+    {"kind": "tutorial", "title": "神秘家宽已开车，顺便替大家试试claude 如何，全程记录，明天开pro", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1154275-1"},
     {"kind": "paper", "title": "标价 35 折的 AI 中转，实测比官方直连贵 5.5 倍：算清大模型的真实账单", "source": "v2ex", "url": "https://www.v2ex.com/t/1263970"},
     {"kind": "paper", "title": "今天看到一篇有意思的paper,SpaghettiCodeBench衡量agent多会造屎山", "source": "x", "url": "https://x.com/mizorewww/status/2135310140907667932"},
     {"kind": "paper", "title": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通", "source": "linuxdo", "url": "https://linux.do/t/topic/3413790"},
-    {"kind": "paper", "title": "Anthropic 试验：社科研究者用 Claude Code 后新项目多 14%，论文产出没有明显增加", "source": "linuxdo", "url": "https://linux.do/t/topic/3322035"}
+    {"kind": "video", "title": "已稳定4天 0.0.1倍 hub站 6.1sol 6.2sol 6a", "source": "linuxdo", "url": "https://linux.do/t/topic/3395007"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "Slash 创业公司开户赠金", "offer": "符合资格的新Slash客户最高可获2500美元现金，部分合作伙伴渠道最高5000美元，当前YC批次最高10000美元", "url": "https://test.startupcfo.ai/perks/slash", "value": "多数符合资格者最高$2,500，部分渠道最高$5,000", "type": "free"},
-    {"title": "Slash 合作伙伴创业公司现金奖励", "offer": "符合条件的Slash新客户最高可获$2,500现金，部分合作伙伴最高$5,000，当前Y Combinator批次最高$10,000", "url": "https://test.startupcfo.ai/perks/slash", "value": "最高$2,500（部分伙伴$5,000，当前YC批次$10,000）", "type": "free"},
-    {"title": "Devin for Startups Holiday Bots 赠送额度", "offer": "为初创公司提供 $1,000 Bot credits，并赠送 1 个月个人版 Devin Max", "url": "https://tokenpromos.com/en", "value": "约$1000 Bot额度 + 免费1个月Devin Max", "type": "free"}
+    {"title": "RunPod 创业公司 GPU 额度 $1,000–$5,000", "offer": "RunPod 为创业公司提供 $1,000–$5,000 免费 GPU 额度申请", "url": "https://startupscredits.com/guides/free-gpu-credits/", "value": "$1,000–$5,000 GPU 额度（创业公司申请）", "type": "free"},
+    {"title": "Slash 初创企业合作项目赠金", "offer": "合资格新客户最高可获$2,500现金，部分合作方最高$5,000，当前YC批次为$10,000", "url": "https://test.startupcfo.ai/perks/slash", "value": "多数合资格初创最高$2,500；部分合作方最高$5,000；当前YC批次$10,000", "type": "free"},
+    {"title": "RunPod 初创公司 GPU 额度", "offer": "符合条件的初创公司可申请 $1,000-$5,000 RunPod GPU 额度", "url": "https://startupscredits.com/guides/free-gpu-credits/", "value": "$1,000-$5,000 GPU 额度；按区间下限估算 $1,000", "type": "free"}
   ]
 }
