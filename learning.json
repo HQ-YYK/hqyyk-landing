@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-24T23:56:28.937370+00:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-25T23:56:08.891993+00:00",
   "learning": [
-    {"kind": "tutorial", "title": "神秘家宽已开车，顺便替大家试试claude 如何，全程记录，明天开pro", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1154275-1"},
-    {"kind": "paper", "title": "标价 35 折的 AI 中转，实测比官方直连贵 5.5 倍：算清大模型的真实账单", "source": "v2ex", "url": "https://www.v2ex.com/t/1263970"},
-    {"kind": "paper", "title": "今天看到一篇有意思的paper,SpaghettiCodeBench衡量agent多会造屎山", "source": "x", "url": "https://x.com/mizorewww/status/2135310140907667932"},
-    {"kind": "paper", "title": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通", "source": "linuxdo", "url": "https://linux.do/t/topic/3413790"},
-    {"kind": "video", "title": "已稳定4天 0.0.1倍 hub站 6.1sol 6.2sol 6a", "source": "linuxdo", "url": "https://linux.do/t/topic/3395007"}
+    {"kind": "paper", "title": "大睡理论：在人工智能时代什么时候该睡觉？ | arxiv", "source": "linuxdo", "url": "https://linux.do/t/topic/3431384"},
+    {"kind": "tutorial", "title": "我之所以迟迟不开源 Alma，就是因为我对 Alma 的代码很不满意，其实 Alma 的有些地方写得非常糟糕，所以我一直羞于开源。", "source": "x", "url": "https://x.com/yetone/status/2136486274941014162"},
+    {"kind": "tutorial", "title": "各位佬友们都是如何把Zcode的1亿鸡蛋给用完的?", "source": "linuxdo", "url": "https://linux.do/t/topic/3430862"},
+    {"kind": "paper", "title": "这一年学了不少东西，从 Transformer 到手写 GPT-2 顺带看了一点论文，像 MLA、MoE、KV Cache 这些", "source": "x", "url": "https://x.com/antiAIvo/status/2135333237283000537"},
+    {"kind": "paper", "title": "标价 35 折的 AI 中转，实测比官方直连贵 5.5 倍：算清大模型的真实账单", "source": "v2ex", "url": "https://www.v2ex.com/t/1263970"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "RunPod 创业公司 GPU 额度 $1,000–$5,000", "offer": "RunPod 为创业公司提供 $1,000–$5,000 免费 GPU 额度申请", "url": "https://startupscredits.com/guides/free-gpu-credits/", "value": "$1,000–$5,000 GPU 额度（创业公司申请）", "type": "free"},
-    {"title": "Slash 初创企业合作项目赠金", "offer": "合资格新客户最高可获$2,500现金，部分合作方最高$5,000，当前YC批次为$10,000", "url": "https://test.startupcfo.ai/perks/slash", "value": "多数合资格初创最高$2,500；部分合作方最高$5,000；当前YC批次$10,000", "type": "free"},
-    {"title": "RunPod 初创公司 GPU 额度", "offer": "符合条件的初创公司可申请 $1,000-$5,000 RunPod GPU 额度", "url": "https://startupscredits.com/guides/free-gpu-credits/", "value": "$1,000-$5,000 GPU 额度；按区间下限估算 $1,000", "type": "free"}
+    {"title": "CircleCI 初创计划最高 $20,000 计算额度", "offer": "最高 $20,000 免费计算额度、最长 24 个月免费，并含免费 Starter Support", "url": "https://that.promo/for-devs", "value": "最高约 $20,000 计算额度", "type": "free"},
+    {"title": "Slash 创业公司开户现金奖励", "offer": "符合条件的 Slash 新客户可获得最高 $2,500 现金，部分伙伴项目最高 $5,000，当前 Y Combinator 批次为 $10,000。", "url": "https://test.startupcfo.ai/perks/slash", "value": "多数符合条件者最高约 $2,500；部分伙伴最高 $5,000，当前 YC 批次 $10,000", "type": "free"},
+    {"title": "GitHub学生开发者包", "offer": "学生在读期间免费使用GitHub Pro，并含$100 Azure额度及Heroku每月$13额度（24个月）", "url": "https://startupscredits.com/students/github-student-developer-pack/", "value": "明确额度合计$412（$100 Azure+$13×24个月Heroku），另含免费GitHub Pro", "type": "free"}
   ]
 }
