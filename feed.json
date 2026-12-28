@@ -1,3 +1,4 @@
-{"date": "2026-12-27", "generated_at": "2026-12-27 07:58:19 +08:00","items":[
-{"category":"💡 Ideas","excerpt":"我可以用一个你批准的真实小任务，跑完 DeepSeek 打回、Claude 重写和你亲自插手的全过程。整次验证带硬性词元上限，触及上限自动停，并逐轮记录消耗和打回质量。","id":"775c08b7-4d43-45b8-80ae-5ba5b1fd8257","title":"给 Agent-Studio 核心回路跑一次真模型小验","url":""},
-{"category":"免费 API","excerpt":"免费期到 2027 年 1 月 6 日 00:00 UTC，12 月 25 日的清单已按官方文档核对过这一档。Direct 模式超量后按原价计费，所以每日上限要自己卡住。","id":"bf8c09c9-65cf-42e2-b56f-f248add6eb57","title":"CodeRouter 五款 Qwen 编程模型每日免费 100 次","url":"https://ytm.app/ai-digest-2026-12-25/"}]}
+{"date": "2026-12-28", "generated_at": "2026-12-28 08:00:26 +08:00","items":[
+{"category":"agent 工作流","excerpt":"TriBody-Agents 的 Advisor 只在重大方案分叉时介入，交给它的简报被压到不超过 3KB。驾驶舱把配额消耗和重置倒计时摆在同一页上，稀缺额度不会在杂活里悄悄烧完。","id":"90345fe4-18a7-4167-8a44-19f92786b56f","title":"TriBody-Agents 把多模型拆成对话、执行、复核三角色","url":"https://www.aiboss88.com/news/project-tribody-agents"},
+{"category":"多模态","excerpt":"12月25日，DeepSeek Search API 开始支持用文字搜图和用图片找相似图。以图搜图时可以再加文字说明，并圈定图片里要搜的区域。","id":"9b3ad309-847e-48c3-b8e9-9b43f2c6ad87","title":"DeepSeek Search API 新增图片搜索","url":"https://api-docs.deepseek.com/updates/"},
+{"category":"免费算力","excerpt":"12月26日核实的免费额度清单说，未注册过 AMD 开发者计划的新用户关联魔搭账号后，可在「我的 Notebook」领取这份额度。免费实例同一时间只能运行一台，启动前要先停掉其他免费实例。","id":"eee55344-8a25-4af1-ae46-2b88b88bec75","title":"AMD×魔搭送100小时192GB显存GPU","url":"https://www.aihr.wang/18231.html"}]}
