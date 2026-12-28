@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-26T23:57:19.437006+00:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T00:02:00.759645+00:00",
   "learning": [
-    {"kind": "tutorial", "title": "gpt0元优惠享受攻略", "source": "linuxdo", "url": "https://linux.do/t/topic/3435314"},
-    {"kind": "tutorial", "title": "公司内网如何用上 Claude Code", "source": "v2ex", "url": "https://www.v2ex.com/t/1267877"},
+    {"kind": "paper", "title": "斯坦福大学 CS329Z：AI智能体工程｜2026 秋季", "source": "linuxdo", "url": "https://linux.do/t/topic/3439809"},
+    {"kind": "tutorial", "title": "不用 Sidechat，我还是真意识不到 AI 正在做如此疯狂的事情。", "source": "x", "url": "https://x.com/yetone/status/2137128605373329872"},
     {"kind": "paper", "title": "这一年学了不少东西，从 Transformer 到手写 GPT-2 顺带看了一点论文，像 MLA、MoE、KV Cache 这些", "source": "x", "url": "https://x.com/antiAIvo/status/2135333237283000537"},
     {"kind": "paper", "title": "标价 35 折的 AI 中转，实测比官方直连贵 5.5 倍：算清大模型的真实账单", "source": "v2ex", "url": "https://www.v2ex.com/t/1263970"},
     {"kind": "paper", "title": "今天看到一篇有意思的paper,SpaghettiCodeBench衡量agent多会造屎山", "source": "x", "url": "https://x.com/mizorewww/status/2135310140907667932"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "AWS 新客免费额度", "offer": "新 AWS 客户在6个月内最高可得 $200 额度，其中注册得 $100、最高再赚 $100", "url": "https://perq.sh/packs/bootstrapped-no-application-pack", "value": "最高 $200 额度", "type": "free"},
-    {"title": "Replit Pro 免费2个月", "offer": "免费获得2个月 Replit Pro，价值约 $200", "url": "https://newish.dev/", "value": "约 $200（2个月 Pro）", "type": "trial"},
-    {"title": "AWS 新客最高$200额度", "offer": "新AWS客户使用Free plan可获最高$200额度，有效期相关期限为6个月", "url": "https://perq.sh/packs/bootstrapped-no-application-pack", "value": "最高$200额度（注册得$100，另最高可再赚$100）", "type": "free"}
+    {"title": "Perq开发者工具免费额度（含$100 ChatGPT额度）", "offer": "Perq汇总100个已验证的开发者工具优惠，包括免费层、注册额度、初创计划与学生优惠，摘要提及$100 ChatGPT额度。", "url": "https://perq.sh/category/dev-tools", "value": "约$100 ChatGPT额度，其余免费层价值未知", "type": "free"},
+    {"title": "阿里云 Model Studio Qwen 免费额度", "offer": "每个模型提供1,000,000免费tokens，每个图像模型另有10张图片额度", "url": "https://emergent.fm/perks/all", "value": "每模型100万tokens，原文未给美元金额，估算约$20", "type": "free"},
+    {"title": "The Vibe Hosting 免费托管额度", "offer": "每月提供 $0.90 免费额度，手机验证后每月 $2.25，可供编码 Agent 使用 Linux 服务器与 HTTPS 服务", "url": "https://that.promo/for-devs?sort=added", "value": "$0.90/月免费额度，手机验证后 $2.25/月", "type": "free"}
   ]
 }
