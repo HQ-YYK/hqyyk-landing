@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-30T23:56:16.631514+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2026-12-31T23:56:11.468005+00:00",
   "learning": [
-    {"kind": "paper", "title": "【AI4S】今年的科研进度条还没拉满？让 AI 来搭把手！", "source": "linuxdo", "url": "https://linux.do/t/topic/3457144"},
-    {"kind": "tutorial", "title": "GPT 6.3 Astra 弱智版 如何破？", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1169461-1"},
-    {"kind": "tutorial", "title": "刷到一个muse跳过绑卡的教程", "source": "linuxdo", "url": "https://linux.do/t/topic/3457538"},
-    {"kind": "tutorial", "title": "【muse是最好用的bot】让 Muse 当「夜班包工头」：我是如何靠长期守候，一夜榨干 5 个 Codex 账号额度的", "source": "linuxdo", "url": "https://linux.do/t/topic/3453021"},
-    {"kind": "tutorial", "title": "纽约时报：SpaceXSI是如何蒸馏Claude又是如何被抓包的", "source": "linuxdo", "url": "https://linux.do/t/topic/3457511"}
+    {"kind": "tutorial", "title": "iOS添加Muse小组件，让你的虚拟形象在桌面动起来的一点教程/小Tips。", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1170265-1"},
+    {"kind": "video", "title": "德国沃达丰手机号领取2个月Google AI Pro + YouTube Premium", "source": "linuxdo", "url": "https://linux.do/t/topic/3446148"},
+    {"kind": "paper", "title": "这一年学了不少东西，从 Transformer 到手写 GPT-2 顺带看了一点论文，像 MLA、MoE、KV Cache 这些", "source": "x", "url": "https://x.com/antiAIvo/status/2135333237283000537"},
+    {"kind": "video", "title": "德国 Vodafone 免费领取两个月 Google AI Pro（5TB），可开通即退订，附赠 YouTube Premium 羊毛", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1163500-1"},
+    {"kind": "video", "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube", "source": "v2ex", "url": "https://www.v2ex.com/t/1268898"}
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "GitHub 初创公司平台额度", "offer": "初创公司可获得为期 12 个月的 10,000 美元 GitHub 平台额度，可用于 GitHub Enterprise、Copilot 等产品", "url": "https://creditforstartups.com/students/github-student-developer-pack", "value": "10,000 美元额度/12 个月", "type": "free"},
-    {"title": "Revolut新客$20返现", "offer": "新客户注册Revolut并完成首笔虚拟或实体卡支付，可获得$20返现 credited to account。", "url": "https://www.revolut.com/en-US/promo/aff-us-20offer-expat/?irclickid=&irgwc=1&afsrc=1&p=i0&ext=2365116&clickid=&RA=", "value": "$20返现", "type": "free"},
-    {"title": "Gate Card 首卡开卡奖励", "offer": "首次开通 Gate Card 得 2 USDT 现金券，另可再赚 6 USDT，合计最高 8 USDT", "url": "https://www.gate.com/announcements/article/103458", "value": "最高 8 USDT 现金券（开卡2 + 额外6）", "type": "free"}
+    {"title": "学生 $100 Codex 额度", "offer": "美国和加拿大学生可获得 $100 Codex credits", "url": "https://startupcredits.fyi/blog/chatgpt-student-discount/", "value": "$100 Codex额度", "type": "free"},
+    {"title": "Akamai $100 云额度", "offer": "提供 $100 免费 VPS/云额度", "url": "https://comparehostingonline.com/guides/free-vps-and-free-trials/", "value": "约$100额度，期限文本未明确", "type": "free"},
+    {"title": "Linode $100 免费试用额度", "offer": "$100 试用额度，评估期 60 天", "url": "https://servernewshub.com/free-vps-trials-2026/", "value": "$100 试用额度", "type": "trial"}
   ]
 }
