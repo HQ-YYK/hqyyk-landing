@@ -1,8 +1,8 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2026-12-31T23:56:11.468005+00:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T23:56:02.210758+00:00",
   "learning": [
-    {"kind": "tutorial", "title": "iOS添加Muse小组件，让你的虚拟形象在桌面动起来的一点教程/小Tips。", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1170265-1"},
+    {"kind": "tutorial", "title": "分享一下我是如何开通Claude Pro并且不用KYC的", "source": "linuxdo", "url": "https://linux.do/t/topic/3464763"},
     {"kind": "video", "title": "德国沃达丰手机号领取2个月Google AI Pro + YouTube Premium", "source": "linuxdo", "url": "https://linux.do/t/topic/3446148"},
     {"kind": "paper", "title": "这一年学了不少东西，从 Transformer 到手写 GPT-2 顺带看了一点论文，像 MLA、MoE、KV Cache 这些", "source": "x", "url": "https://x.com/antiAIvo/status/2135333237283000537"},
     {"kind": "video", "title": "德国 Vodafone 免费领取两个月 Google AI Pro（5TB），可开通即退订，附赠 YouTube Premium 羊毛", "source": "nodeseek", "url": "https://www.nodeseek.com/post-1163500-1"},
@@ -10,8 +10,8 @@
   ],
   "mainline": {"watched": 0, "total": 0, "intake_pending": 0, "next_module": null, "next_title": null, "next_url": null, "next_duration": null},
   "deals": [
-    {"title": "学生 $100 Codex 额度", "offer": "美国和加拿大学生可获得 $100 Codex credits", "url": "https://startupcredits.fyi/blog/chatgpt-student-discount/", "value": "$100 Codex额度", "type": "free"},
-    {"title": "Akamai $100 云额度", "offer": "提供 $100 免费 VPS/云额度", "url": "https://comparehostingonline.com/guides/free-vps-and-free-trials/", "value": "约$100额度，期限文本未明确", "type": "free"},
-    {"title": "Linode $100 免费试用额度", "offer": "$100 试用额度，评估期 60 天", "url": "https://servernewshub.com/free-vps-trials-2026/", "value": "$100 试用额度", "type": "trial"}
+    {"title": "Inference.net 开源 AI 免费算力", "offer": "为从事开源 AI 项目的开发者和研究者提供最高 $10,000 免费算力。", "url": "https://that.promo/for-devs?sort=added", "value": "最高 $10,000 免费算力", "type": "free"},
+    {"title": "Devin Max 免费1个月及 $2,000 Bot credits", "offer": "面向初创公司提供免费1个月 Devin Max，并赠送 $2,000 Bot credits。", "url": "https://dealcredo.com/free-ai-plans/", "value": "免费1个月加$2,000 credits，至少约$2,000", "type": "free"},
+    {"title": "AWS 免费额度（最高 $200）", "offer": "最高可获得 $200 AWS 额度，通常无需提供付款方式", "url": "https://lumichats.com/blog/free-ai-credits-no-credit-card-january-2027", "value": "最高约 $200 云额度", "type": "free"}
   ]
 }
